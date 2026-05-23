@@ -136,6 +136,50 @@ Python, JavaScript/JSX, TypeScript/TSX, Java, Go, Rust, C, C++, C#, Ruby, PHP, K
 - **Incremental**: MD5 hash cache — unchanged files are skipped automatically
 - **增量更新**：MD5 哈希缓存——未修改的文件自动跳过
 
+## Use as MCP Server / 作为 MCP 服务使用
+
+This tool can run as an MCP server, letting AI agents (Claude Code, Cursor, etc.) call it directly — no manual commands needed.
+
+这个工具可以作为 MCP server 运行，让 AI agent（Claude Code、Cursor 等）直接调用——不用手动敲命令。
+
+### Setup / 配置
+
+Add to your Claude Code config (`~/.claude/claude_desktop_config.json` or project `.mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "deepseek-summary": {
+      "command": "python",
+      "args": ["D:/path/to/mcp_server.py"],
+      "env": {
+        "DEEPSEEK_API_KEY": "your-key-here"
+      }
+    }
+  }
+}
+```
+
+### Available Tools / 可用工具
+
+| Tool | Description |
+|------|-------------|
+| `summarize_project` | Generate per-file summaries / 生成逐文件摘要 |
+| `deep_analyze` | Generate architecture narrative / 生成跨文件架构讲解 |
+| `read_summary` | Read a generated summary / 读取已生成的摘要 |
+
+### Example / 示例
+
+Once configured, just tell your AI agent:
+
+配置好后，直接对 AI agent 说：
+
+> "帮我用 deepseek-summary 分析一下 ./src 目录的架构"
+>
+> "Summarize my project at ./src with deep analysis"
+
+The agent will call the MCP tools automatically.
+
 ## License
 
 MIT
