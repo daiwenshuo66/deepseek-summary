@@ -8,13 +8,13 @@
 
 ## The Problem / 问题
 
-You're working on a large project — 200 files, 50,000 lines of code. You want Claude or GPT-4 to help you refactor, debug, or understand the architecture. But these top-tier models have a context window of 128K–200K tokens. Your codebase is 800K tokens.
+You're working on a large project — 200 files, 50,000 lines of code. You want Claude or GPT-5.5 to help you refactor, debug, or understand the architecture. But these top-tier models have a context window of 128K–200K tokens. Your codebase is 800K tokens.
 
 So you start copy-pasting. A file here, a file there. You lose cross-file context. The AI gives you advice that breaks something in a module it never saw. You paste more files, hit the context limit, start over. An hour later you've spent more time feeding the AI than actually coding.
 
 **Sound familiar?**
 
-你的项目有 200 个文件、5 万行代码。你想让 Claude 或 GPT-4 帮你重构、调试、梳理架构。但这些顶级模型的上下文窗口只有 128K–200K token，而你的代码库有 80 万 token。
+你的项目有 200 个文件、5 万行代码。你想让 Claude 或 GPT-5.5 帮你重构、调试、梳理架构。但这些顶级模型的上下文窗口只有 128K–200K token，而你的代码库有 80 万 token。
 
 于是你开始复制粘贴。这个文件贴一点，那个文件贴一点。跨文件的上下文丢了，AI 给的建议在另一个它没看到的模块里炸了。你继续贴，撞上了上下文限制，只能从头再来。一个小时过去，你喂 AI 的时间比写代码还长。
 
@@ -26,7 +26,7 @@ So you start copy-pasting. A file here, a file there. You lose cross-file contex
 
 Here's the thing: **not all AI models are equal, but they can work together.**
 
-DeepSeek has a massive context window and costs almost nothing. Claude and GPT-4 are brilliant but expensive and context-limited.
+DeepSeek has a massive context window and costs almost nothing. Claude and GPT-5.5 are brilliant but expensive and context-limited.
 
 What if you let the cheap model **read** your entire codebase, and produce a compressed, structured summary — then feed *that* to the expensive model as context?
 
@@ -36,7 +36,7 @@ That's exactly what this tool does.
 
 关键洞察：**AI 模型各有所长，但它们可以协作。**
 
-DeepSeek 上下文窗口巨大，价格几乎可以忽略。Claude 和 GPT-4 极其聪明，但贵且上下文有限。
+DeepSeek 上下文窗口巨大，价格几乎可以忽略。Claude 和 GPT-5.5 极其聪明，但贵且上下文有限。
 
 如果让便宜的模型**通读**你的整个代码库，产出一份压缩的、结构化的摘要——然后把摘要喂给贵的模型当上下文呢？
 
